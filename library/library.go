@@ -39,7 +39,7 @@ func (l *Library) BorrowBook(id string) error {
 		return fmt.Errorf("book %s is already borrowed", id)
 	}
 	b.IsBorrowed = true
-	l.books[id] = b 
+	l.books[id] = b
 	return nil
 }
 
